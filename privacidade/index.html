@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacidade · Olhão à Mão</title>
+  <meta name="description" content="Política de privacidade da app Olhão à Mão: o que fica no telemóvel, o que sai dele e os seus direitos.">
+  <!--
+    Página estática para o URL da política de privacidade que a App Store e
+    a Google Play pedem (ver docs/publicar.md). Sem dependências externas:
+    abre em qualquer alojamento estático. O texto é o mesmo da app
+    (lib/ecras/privacidade.dart) e de docs/politica-privacidade.md; o teste
+    test/ecras/privacidade_test.dart falha se se afastarem.
+  -->
+  <style>
+    :root {
+      color-scheme: light dark;
+      /* As cores do tema «Ria e Cal» (lib/nucleo/tema.dart). */
+      --fundo: #F4F1EA;
+      --tinta: #14212B;
+      --tinta-secundaria: #4A5862;
+      --primaria: #0B5466;
+      --aresta: #8C8676;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --fundo: #0E1A24;
+        --tinta: #F1EEE6;
+        --tinta-secundaria: #A7B6BE;
+        --primaria: #7CC8D3;
+        --aresta: #6E8494;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--fundo);
+      color: var(--tinta);
+      font: 1.125rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      overflow-wrap: break-word;
+      hyphens: manual;
+    }
+    .platibanda { height: 6px; background: var(--primaria); }
+    main {
+      max-width: 44rem;
+      margin: 0 auto;
+      padding: 2rem 1rem 3rem;
+    }
+    .marca {
+      margin: 0 0 0.25rem;
+      color: var(--primaria);
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 0.5rem; }
+    h2 {
+      font-size: 1.25rem;
+      line-height: 1.3;
+      margin: 2rem 0 0.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--aresta);
+    }
+    p, li { margin: 0 0 0.75rem; }
+    ul { padding-left: 1.25rem; margin: 0 0 0.75rem; }
+    .data { color: var(--tinta-secundaria); margin-bottom: 1.5rem; }
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--aresta);
+      color: var(--tinta-secundaria);
+      font-size: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="platibanda" aria-hidden="true"></div>
+  <main>
+    <p class="marca">Olhão à Mão</p>
+    <h1>Política de privacidade do Olhão à Mão</h1>
+    <p class="data">Última atualização: 17 de dezembro de 2026</p>
+    <article>
+      <h2>Quem somos</h2>
+      <p>O Olhão à Mão é uma app independente e não oficial, feita pela ProCodersPT. Não tem ligação à Câmara Municipal de Olhão nem às entidades cujos dados mostra.</p>
+      <p>A ProCodersPT é a responsável pelo tratamento dos dados descritos nesta política. Contacto: <a href="mailto:procoderspt@gmail.com">procoderspt@gmail.com</a></p>
+
+      <h2>Em resumo</h2>
+      <ul>
+        <li>A app não tem contas nem anúncios e não pede o seu email, telefone ou outros dados de contacto.</li>
+        <li>As suas preferências e o que a app aprende com o seu uso ficam no telemóvel.</li>
+        <li>A localização é usada só no telemóvel e a app nunca a envia.</li>
+        <li>As estatísticas anónimas só são enviadas se disser que sim, e pode desligá-las a qualquer momento.</li>
+        <li>Não vendemos dados nem os usamos para publicidade.</li>
+      </ul>
+
+      <h2>O que fica no telemóvel</h2>
+      <p>O nome que escolher (só para a app o cumprimentar), as respostas das boas-vindas, o Modo Sénior, a aparência, os favoritos, as notificações ligadas e o que a app aprende com o seu uso (os ecrãs e atalhos que mais abre e as pesquisas recentes) ficam guardados no próprio telemóvel. A app guarda também cópias dos dados públicos que descarregou, para funcionar sem rede.</p>
+      <p>A app não envia estes dados. Como as definições das outras apps, podem ir na cópia de segurança do telemóvel (Google no Android, iCloud no iPhone), se a tiver ligada; essa cópia é tratada pela Google ou pela Apple, segundo as regras delas.</p>
+      <p>Pode apagar o que a app aprendeu nas Definições («Apagar o que a app aprendeu»). Desinstalar a app apaga o que ela guardou no telemóvel, mas a cópia de segurança pode trazê-lo de volta se a voltar a instalar.</p>
+
+      <h2>Localização</h2>
+      <p>A app só pede acesso à localização quando toca em «Perto de mim» ou no botão da sua posição. Se autorizar, a posição é usada no telemóvel para ordenar por distância paragens, farmácias, serviços, lojas e bombas de gasolina e para centrar o mapa; com a autorização dada, o cartão dos transportes do ecrã Hoje também a usa para mostrar as paragens mais próximas.</p>
+      <p>A app não envia a sua posição a ninguém nem a guarda. Pode retirar a autorização a qualquer momento nas definições do telemóvel.</p>
+
+      <h2>Estatísticas anónimas (opcionais)</h2>
+      <p>Para sabermos quantas pessoas usam a app e o que vale a pena melhorar, a app pode enviar estatísticas anónimas, mas só se disser que sim: nas boas-vindas, numa pergunta que aparece uma só vez a quem já usava a app, ou nas Definições, em «Estatísticas anónimas». Enquanto não disser que sim, não se conta nem se envia nada.</p>
+      <p>Com as estatísticas ligadas, a app envia, no máximo de meia em meia hora:</p>
+      <ul>
+        <li>um número aleatório criado pela app na primeira vez (não é o número de telefone, nem o identificador do aparelho, nem o das notificações);</li>
+        <li>se o telemóvel é iPhone ou Android;</li>
+        <li>a versão da app;</li>
+        <li>se o Modo Sénior está ligado;</li>
+        <li>quantas vezes abriu nesse dia cada tipo de ecrã (por exemplo «mapa» ou «paragem»).</li>
+      </ul>
+      <p>Nunca se envia o seu nome, a sua posição, o que escreve nas pesquisas, nem que paragem, serviço ou notícia abriu.</p>
+      <p>Os dados vão para uma base de dados no Supabase, alojada na União Europeia (Irlanda), e são apagados automaticamente ao fim de 13 meses. A tabela das estatísticas não guarda o endereço IP; como em qualquer ligação à internet, os servidores do Supabase podem registá-lo durante pouco tempo nos registos técnicos. A ProCodersPT só vê os números somados, nunca os de uma instalação.</p>
+      <p>A base legal é o seu consentimento (artigo 6.º, n.º 1, alínea a), do RGPD). Pode retirá-lo a qualquer momento desligando «Estatísticas anónimas» nas Definições; a partir daí a app não envia mais nada.</p>
+
+      <h2>Notificações</h2>
+      <p>As notificações estão desligadas até as ligar nas Definições. Se ligar um tema (avisos do tempo, da água ou cortes de luz), o telemóvel regista-se no Firebase Cloud Messaging, o serviço de notificações da Google, que lhe atribui um identificador para lhe poder entregar os avisos; no iPhone, a entrega passa também pelo serviço de notificações da Apple. A app subscreve os temas que escolheu e não envia o seu nome nem a sua posição.</p>
+      <p>Esse identificador fica com a Google e não é guardado nos nossos servidores. Quem nunca liga notificações não usa este serviço. O tratamento destes dados pela Google segue a política de privacidade da Google.</p>
+
+      <h2>Mapas</h2>
+      <p>Os mapas usam o Google Maps. Para desenhar o mapa, o telemóvel liga-se aos servidores da Google, que recebem dados técnicos como o endereço IP, a zona do mapa que está a ver e dados de diagnóstico e do aparelho, segundo os termos e a política de privacidade da Google. Se o mapa se centrar na sua posição, é essa zona que o mapa descarrega.</p>
+      <p>A app não usa os serviços de pesquisa de sítios da Google: as listas de sítios vêm do OpenStreetMap e de outras fontes abertas.</p>
+
+      <h2>Dados públicos e outros sites</h2>
+      <p>Os horários, avisos, notícias, preços e outros dados que a app mostra vêm de fontes públicas e oficiais (como o IPMA, a CP, a DGEG, a E-REDES, a Proteção Civil, a Câmara Municipal de Olhão, o OpenStreetMap e a Wikimedia Commons) e de robôs nossos que os leem nesses sites e os guardam no Supabase. Para os obter, o telemóvel liga-se diretamente a alguns desses serviços e ao Supabase; como em qualquer ligação à internet, esses servidores veem o endereço IP do telemóvel. Nesses pedidos a app não envia dados sobre si.</p>
+      <p>Quando abre uma notícia, um site, um telefone ou um caminho a partir da app, passa para outra app ou site, com a sua própria política de privacidade.</p>
+
+      <h2>Com quem partilhamos</h2>
+      <p>Não vendemos dados nem os partilhamos para publicidade. Os únicos serviços que tratam dados por causa da app são o Supabase (estatísticas, se as ligar, e dados públicos), a Google (Firebase Cloud Messaging, se ligar notificações, e Google Maps) e, no iPhone, a Apple (entrega das notificações). A Google e a Apple podem tratar dados fora da União Europeia, com as garantias previstas no RGPD.</p>
+
+      <h2>Os seus direitos</h2>
+      <p>Pelo Regulamento Geral sobre a Proteção de Dados (RGPD) tem direito de acesso, retificação, apagamento, limitação e oposição ao tratamento e de portabilidade, e pode retirar o consentimento a qualquer momento, sem afetar o que foi feito antes.</p>
+      <p>Como a app não tem contas e as estatísticas só levam um número aleatório que não está ligado a si, normalmente não conseguimos saber que registos são seus (artigo 11.º do RGPD). Os dados que ficam no telemóvel pode vê-los, mudá-los e apagá-los na própria app, ou desinstalando-a.</p>
+      <p>Para exercer os seus direitos ou tirar dúvidas, contacte-nos: <a href="mailto:procoderspt@gmail.com">procoderspt@gmail.com</a>. Pode também apresentar reclamação à Comissão Nacional de Proteção de Dados (CNPD, www.cnpd.pt).</p>
+
+      <h2>Alterações</h2>
+      <p>Se esta política mudar, atualizamos a data no topo e a versão que está dentro da app.</p>
+    </article>
+    <footer>
+      <p>Olhão à Mão é uma app independente e não oficial, sem ligação à Câmara Municipal de Olhão.</p>
+    </footer>
+  </main>
+</body>
+</html>
